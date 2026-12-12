@@ -1,0 +1,31 @@
+---
+import { site } from '../../site.config.mjs';
+const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+interface Props { title: string; description: string; canonical?: string; type?: string; jsonld?: object[]; image?: string; noindex?: boolean; }
+const { title, description, canonical, type = 'website', jsonld = [], image, noindex = false } = Astro.props;
+const url = canonical ?? new URL(site.url).origin + Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/');
+const ogImage = image ?? `${site.url}/og-padrao.png`;
+const legal = {
+  '@context': 'https://schema.org', '@type': 'LegalService', name: site.escritorio, url: site.url,
+  description: site.descricao, telephone: '+' + site.whatsapp, email: site.email,
+  address: { '@type': 'PostalAddress', addressLocality: site.cidade, addressRegion: site.uf, addressCountry: 'BR' },
+  areaServed: ['Goiás', 'Distrito Federal', 'Brasil'],
+  sameAs: [site.instagram, site.linkedin].filter(Boolean),
+  knowsAbout: site.areas.map(a => a.nome),
+};
+---
+<title>{title}</title>
+<meta name="description" content={description} />
+{noindex && <meta name="robots" content="noindex, follow" />}
+{site.verificacaoGoogle && <meta name="google-site-verification" content={site.verificacaoGoogle} />}
+{site.analytics && <><script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analytics}`}></script><script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${site.analytics}',{anonymize_ip:true});`} /></>}
+<link rel="canonical" href={url} />
+<meta property="og:type" content={type} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={url} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:locale" content="pt_BR" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json" set:html={JSON.stringify(legal)} />
+{jsonld.map(j => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}

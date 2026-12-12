@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../../site.config.mjs';
+const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+---
+<Base title={`Página não encontrada | ${site.escritorio}`} description="A página que você procura não existe ou mudou de endereço. Veja as áreas de atuação e os artigos do site.">
+  <section><div class="wrap artigo">
+    <h1>Página não encontrada</h1>
+    <p>O endereço que você acessou não existe ou foi alterado. Estes caminhos podem ajudar:</p>
+    <ul>
+      <li><a href={`${base}/`}>Página inicial</a></li>
+      <li><a href={`${base}/areas`}>Áreas de atuação</a></li>
+      <li><a href={`${base}/blog`}>Artigos</a></li>
+      <li><a href={`${base}/contato`}>Contato</a></li>
+    </ul>
+  </div></section>
+</Base>
