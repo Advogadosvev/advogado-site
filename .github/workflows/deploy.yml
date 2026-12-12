@@ -2,7 +2,7 @@ name: Publicar site (GitHub Pages)
 on:
   push: { branches: [main] }
   schedule:
-    - cron: '0 10 * * *'     # todo dia, 7h de Brasília: publica os artigos agendados para o dia
+    - cron: '0 10 * * *'
   workflow_dispatch:
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
@@ -21,7 +21,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    environment: { name: github-pages, url: ${{ steps.deployment.outputs.page_url }} }
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
