@@ -2,18 +2,36 @@
 import Base from '../layouts/Base.astro';
 import { site } from '../../site.config.mjs';
 const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+const curto = site.nome.split(' ').slice(0, 2).join(' ');
 ---
-<Base title={`Sobre | ${site.escritorio}`} description={`Quem é ${site.nome}, ${site.oab}, e como funciona o atendimento.`}>
+<Base title={`Sobre | ${site.escritorio}`} description={`Conheça o ${site.escritorio}: áreas de atuação, forma de atendimento e advogado responsável (${site.oab}).`}>
   <section><div class="wrap artigo">
-    <h1>Sobre {site.nome}</h1>
-    <p>{site.nome}, {site.oab}, atua em direito de família, inventário e sucessões e direito do servidor público, no escritório {site.escritorio}. Atendimento em Brasília, em Goiânia e por videoconferência para todo o Brasil, sempre com hora marcada.</p>
-    <p>[Formação: graduação em Direito pela ..., ano ... . Pós-graduação ou cursos relevantes, se houver. Experiência anterior, se houver.]</p>
-    <h2>Por que escrevo artigos</h2>
-    <p>Boa parte das pessoas que procuram um advogado chega com dúvidas básicas que poderiam ter sido esclarecidas antes. Os artigos deste site existem para isso: explicar, em linguagem comum, como funcionam divórcio, inventário, pensão, PAD e os demais temas da atuação. São informativos e não substituem a análise do caso concreto.</p>
-    <h2>Compromissos</h2>
-    <p>Sigilo profissional, transparência sobre custos e prazos e nenhuma garantia de resultado: o que se pode oferecer é trabalho técnico e informação clara sobre as chances e os riscos de cada caminho.</p>
-    <h2>Como trabalho</h2>
-    <p>Atendimento por vídeo ou presencial, com hora marcada, em Brasília e Goiânia. Honorários sempre apresentados por escrito, com escopo definido, antes da contratação. Cada cliente recebe relatório de andamento do processo.</p>
+    <div class="crumbs"><a href={`${base}/`}>Início</a> › Sobre</div>
+    <h1>Sobre o {site.escritorio}</h1>
+    <p>O {site.escritorio} atua em três frentes: direito de família, inventário e sucessões e direito do servidor público. O atendimento é feito em Brasília, em Goiânia e por videoconferência para todo o Brasil, sempre com hora marcada.</p>
+    <p>O escritório trabalha com um número restrito de áreas para que cada caso seja acompanhado de perto, do primeiro contato ao encerramento.</p>
+
+    <h2>Áreas de atuação</h2>
+    <div class="grid">{site.areas.map(a => <div class="card"><h3><a href={`${base}/areas/${a.slug}`}>{a.nome}</a></h3><p>{a.resumo}</p></div>)}</div>
+
+    <h2>Como o escritório trabalha</h2>
+    <ul>
+      <li><strong>Consulta com hora marcada.</strong> Por vídeo ou presencial, com análise dos documentos e explicação das alternativas, incluindo as que dispensam processo judicial.</li>
+      <li><strong>Proposta por escrito.</strong> Honorários, escopo e etapas definidos em documento antes de qualquer contratação.</li>
+      <li><strong>Acompanhamento.</strong> O cliente é informado do andamento do caso a cada etapa relevante.</li>
+      <li><strong>Sigilo profissional.</strong> As informações e os documentos recebidos são usados apenas para o atendimento.</li>
+      <li><strong>Sem promessa de resultado.</strong> O que se oferece é trabalho técnico e informação clara sobre as possibilidades e os riscos de cada caminho.</li>
+    </ul>
+
+    <h2>Advogado responsável</h2>
+    <div class="autor" style="margin-top:1rem"><div class="av">{curto.split(' ').map(p => p[0]).join('')}</div><div><strong>{site.nome}</strong><br/>{site.oab}<br/>Família, sucessões e servidor público</div></div>
+
+    <h2>Por que o escritório publica artigos</h2>
+    <p>Boa parte das pessoas que procuram um advogado chega com dúvidas que podem ser esclarecidas antes da consulta. Os artigos deste site explicam, em linguagem comum e com a indicação da lei, como funcionam divórcio, inventário, pensão, processo disciplinar e os demais temas da atuação. São informativos e não substituem a análise do caso concreto.</p>
+    <p><a href={`${base}/blog`}>Ler os artigos →</a></p>
+
+    <h2>Onde o escritório atende</h2>
+    <p>{site.atendimento}. Não há atendimento sem agendamento.</p>
     <p><a class="btn" href={`${base}/contato`}>Agendar consulta</a></p>
   </div></section>
 </Base>

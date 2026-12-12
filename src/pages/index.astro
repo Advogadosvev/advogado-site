@@ -4,34 +4,76 @@ import { site } from '../../site.config.mjs';
 import locais from '../../conteudo/locais.json';
 import { postsPublicados } from '../lib/posts';
 const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
-const posts = (await postsPublicados()).slice(0, 3);
+const todos = await postsPublicados();
+const posts = todos.slice(0, 3);
 const fmt = (d: Date) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
+const zap = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent('Olá, vim pelo site e gostaria de agendar uma consulta.')}`;
+const temas: Record<string, string[]> = {
+  'direito-de-familia': ['Divórcio consensual, litigioso e em cartório', 'Guarda e convivência', 'Pensão alimentícia', 'União estável e partilha de bens'],
+  'inventario-e-sucessoes': ['Inventário judicial e em cartório', 'Partilha e alvará judicial', 'Testamento', 'Planejamento sucessório'],
+  'servidor-publico': ['Defesa em PAD e sindicância', 'Aposentadoria e revisão de proventos', 'Progressão e gratificações', 'Concursos públicos'],
+};
+const icones: Record<string, string> = {
+  'direito-de-familia': 'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20v-1a6 6 0 0 1 12 0v1M14 20v-1a6 6 0 0 1 8-5',
+  'inventario-e-sucessoes': 'M6 2h9l5 5v15H6zM15 2v5h5M9 13h8M9 17h8',
+  'servidor-publico': 'M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z',
+};
+const duvidas = site.areas.flatMap(a => (a.faq ?? []).slice(0, 2).map(f => ({ ...f, area: a })));
 ---
 <Base title={site.titulo} description={site.descricao}>
   <section class="hero"><div class="wrap">
+    <p class="sobretitulo">{site.escritorio} · Brasília e Goiânia</p>
     <h1>Orientação jurídica clara para decisões que importam</h1>
     <p>{site.descricao}</p>
-    <div class="btns"><a class="btn" href={`${base}/contato`}>Agendar consulta</a><a class="btn" style="background:transparent;color:#fff!important;border:1px solid #fff" href={`${base}/areas`}>Ver áreas de atuação</a></div>
+    <div class="btns"><a class="btn" href={`${base}/contato`}>Agendar consulta</a><a class="btn contorno" href={`${base}/areas`}>Ver áreas de atuação</a></div>
   </div></section>
+  <div class="faixa"><div class="wrap">
+    <div><strong>Hora marcada</strong>Presencial em Brasília e Goiânia</div>
+    <div><strong>Online</strong>Videoconferência para todo o Brasil</div>
+    <div><strong>Por escrito</strong>Proposta de honorários antes da contratação</div>
+    <div><strong>{todos.length} artigos</strong>Conteúdo informativo publicado</div>
+  </div></div>
   <section><div class="wrap">
-    <h2>Áreas de atuação</h2>
-    <div class="grid">{site.areas.map(a => <div class="card"><h3><a href={`${base}/areas/${a.slug}`}>{a.nome}</a></h3><p>{a.resumo}</p></div>)}</div>
+    <p class="rotulo">O que fazemos</p>
+    <h2 class="sem-topo">Áreas de atuação</h2>
+    <div class="grid">{site.areas.map(a => <div class="card area">
+      <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icones[a.slug]} /></svg>
+      <h3><a href={`${base}/areas/${a.slug}`}>{a.nome}</a></h3>
+      <ul>{(temas[a.slug] ?? []).map(t => <li>{t}</li>)}</ul>
+      <a class="mais" href={`${base}/areas/${a.slug}`}>Conhecer a área →</a>
+    </div>)}</div>
   </div></section>
   <section class="cinza"><div class="wrap">
-    <h2>Como funciona o atendimento</h2>
-    <div class="grid">
-      <div class="card"><h3>1. Contato</h3><p>Você descreve a situação pelo WhatsApp ou pelo formulário. A resposta inicial é feita em até um dia útil.</p></div>
-      <div class="card"><h3>2. Consulta</h3><p>Reunião por vídeo ou presencial em {site.cidade}, com análise dos documentos e explicação das alternativas.</p></div>
-      <div class="card"><h3>3. Proposta</h3><p>Proposta de honorários por escrito, com escopo e etapas definidos, antes de qualquer contratação.</p></div>
+    <p class="rotulo">Do primeiro contato à contratação</p>
+    <h2 class="sem-topo">Como funciona o atendimento</h2>
+    <div class="grid passos">
+      <div class="card"><span class="num">1</span><h3>Contato</h3><p>Você descreve a situação pelo WhatsApp ou pelo formulário. A resposta inicial é feita em até um dia útil.</p></div>
+      <div class="card"><span class="num">2</span><h3>Consulta</h3><p>Reunião por vídeo ou presencial em Brasília ou Goiânia, com análise dos documentos e explicação das alternativas.</p></div>
+      <div class="card"><span class="num">3</span><h3>Proposta</h3><p>Proposta de honorários por escrito, com escopo e etapas definidos, antes de qualquer contratação.</p></div>
     </div>
   </div></section>
-  {posts.length > 0 && <section><div class="wrap">
-    <h2>Artigos recentes</h2>
+  <section><div class="wrap duas">
+    <div>
+      <p class="rotulo">Perguntas comuns</p>
+      <h2 class="sem-topo">Dúvidas frequentes</h2>
+      <p>Respostas curtas, com a indicação da lei. Cada tema tem um artigo completo no blog.</p>
+      <p><a href={`${base}/blog`}>Ver todos os artigos →</a></p>
+    </div>
+    <div class="faq">{duvidas.map(d => <details><summary>{d.q}</summary><p>{d.a} <a href={`${base}/areas/${d.area.slug}`}>{d.area.nome} →</a></p></details>)}</div>
+  </div></section>
+  {posts.length > 0 && <section class="cinza"><div class="wrap">
+    <p class="rotulo">Blog</p>
+    <h2 class="sem-topo">Artigos recentes</h2>
     <div class="grid">{posts.map(p => <div class="card"><div class="meta">{fmt(p.data.pubDate)}</div><h3><a href={`${base}/blog/${p.id}`}>{p.data.title}</a></h3><p>{p.data.description}</p></div>)}</div>
     <p style="margin-top:1.5rem"><a href={`${base}/blog`}>Todos os artigos →</a></p>
   </div></section>}
-  <section class="cinza"><div class="wrap">
-    <h2>Atendimento em Brasília e Goiânia</h2>
+  <section><div class="wrap">
+    <p class="rotulo">Onde atendemos</p>
+    <h2 class="sem-topo">Atendimento em Brasília e Goiânia</h2>
     <div class="grid">{locais.paginas.map(l => <div class="card"><h3><a href={`${base}/${l.slug}`}>{l.h1}</a></h3><p>{l.descricao}</p></div>)}</div>
+  </div></section>
+  <section class="chamada"><div class="wrap">
+    <div><h2>Quer conversar sobre o seu caso?</h2><p>O primeiro passo é descrever a situação. A consulta é agendada com hora marcada, por vídeo ou presencial.</p></div>
+    <div class="btns"><a class="btn ouro" href={zap} rel="nofollow">Conversar no WhatsApp</a><a class="btn contorno" href={`${base}/contato`}>Outras formas de contato</a></div>
   </div></section>
 </Base>
