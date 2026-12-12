@@ -1,0 +1,3 @@
+Story 1: "Divórcio online: como funciona a escritura pelo e-Notariado" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Divórcio online é válido?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

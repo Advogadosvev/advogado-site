@@ -1,0 +1,3 @@
+Story 1: "Data-base e revisão geral anual: o servidor pode cobrar?" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "A revisão geral anual é obrigatória?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

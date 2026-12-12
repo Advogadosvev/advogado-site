@@ -1,0 +1,568 @@
+{
+  "_comentario": "Fila editorial. O gerador pega o primeiro item com status 'pendente', escreve o artigo e marca 'publicado' ou 'rejeitado'. Edite à vontade: só 'titulo', 'area', 'palavra_chave' e 'angulo' importam.",
+  "itens": [
+    {
+      "titulo": "Divórcio extrajudicial em Goiânia: requisitos, cartório e documentos",
+      "area": "direito-de-familia",
+      "palavra_chave": "divórcio extrajudicial goiânia",
+      "angulo": "custos de cartório em GO, averbação, quando não cabe",
+      "status": "publicado",
+      "slug": "divorcio-extrajudicial-quando-e-possivel-e-como-funciona",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Divórcio consensual ou litigioso: diferenças, prazos e etapas",
+      "area": "direito-de-familia",
+      "palavra_chave": "divórcio consensual ou litigioso",
+      "angulo": "como cada via funciona e o que muda com filhos menores",
+      "status": "publicado",
+      "slug": "divorcio-litigioso-e-partilha-de-bens-por-regime",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Quanto tempo demora um divórcio? Prazos reais em 2026",
+      "area": "direito-de-familia",
+      "palavra_chave": "quanto tempo demora um divórcio",
+      "angulo": "extrajudicial x consensual judicial x litigioso",
+      "status": "publicado",
+      "slug": "quanto-tempo-demora-um-divorcio-prazos-reais-em-2026",
+      "pubDate": "2026-12-11"
+    },
+    {
+      "titulo": "Divórcio com filhos menores: guarda, convivência e alimentos",
+      "area": "direito-de-familia",
+      "palavra_chave": "divórcio com filhos menores",
+      "angulo": "por que vai ao juiz; o que a Resolução CNJ 571/2024 permite em cartório",
+      "status": "publicado",
+      "slug": "divorcio-com-filhos-menores-guarda-convivencia-e-alimentos",
+      "pubDate": "2026-12-14"
+    },
+    {
+      "titulo": "Partilha de bens no divórcio: regras por regime de bens",
+      "area": "direito-de-familia",
+      "palavra_chave": "partilha de bens no divórcio",
+      "angulo": "comunhão parcial, universal, separação; dívidas; imóvel financiado",
+      "status": "publicado",
+      "slug": "divorcio-litigioso-e-partilha-de-bens-por-regime",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Divórcio online: como funciona a escritura pelo e-Notariado",
+      "area": "direito-de-familia",
+      "palavra_chave": "divórcio online",
+      "angulo": "videoconferência, assinatura digital, quem pode usar",
+      "status": "publicado",
+      "slug": "divorcio-online-como-funciona-a-escritura-pelo-e-notariado",
+      "pubDate": "2026-12-17"
+    },
+    {
+      "titulo": "Pensão alimentícia: como se calcula e o que a Justiça considera",
+      "area": "direito-de-familia",
+      "palavra_chave": "como calcular pensão alimentícia",
+      "angulo": "binômio necessidade-possibilidade; percentuais usuais são referência, não regra",
+      "status": "publicado",
+      "slug": "pensao-alimenticia-como-e-calculada-e-o-que-fazer-se-nao-for-paga",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Até quando se paga pensão alimentícia ao filho?",
+      "area": "direito-de-familia",
+      "palavra_chave": "até quando pagar pensão",
+      "angulo": "maioridade, faculdade, exoneração exige ação",
+      "status": "publicado",
+      "slug": "ate-quando-se-paga-pensao-alimenticia-ao-filho",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Guarda compartilhada: como funciona na prática",
+      "area": "direito-de-familia",
+      "palavra_chave": "guarda compartilhada como funciona",
+      "angulo": "não é divisão de tempo igual; convivência; alimentos continuam",
+      "status": "publicado",
+      "slug": "guarda-compartilhada-como-funciona-e-como-se-divide-a-convivencia",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "União estável: quais são os direitos e como comprovar",
+      "area": "direito-de-familia",
+      "palavra_chave": "união estável direitos",
+      "angulo": "contrato, reconhecimento, regime de bens, herança",
+      "status": "publicado",
+      "slug": "uniao-estavel-direitos-como-comprovar-e-efeitos-sobre-os-bens",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Dissolução de união estável: partilha e pensão",
+      "area": "direito-de-familia",
+      "palavra_chave": "dissolução de união estável",
+      "angulo": "consensual em cartório x judicial",
+      "status": "publicado",
+      "slug": "dissolucao-de-uniao-estavel-partilha-e-pensao",
+      "pubDate": "2026-12-20"
+    },
+    {
+      "titulo": "Alienação parental: o que é e como a lei trata",
+      "area": "direito-de-familia",
+      "palavra_chave": "alienação parental",
+      "angulo": "Lei 12.318, medidas, provas",
+      "status": "publicado",
+      "slug": "alienacao-parental-o-que-e-e-como-a-lei-trata",
+      "pubDate": "2026-12-23"
+    },
+    {
+      "titulo": "Divórcio de alto patrimônio: empresa, holding e bens no exterior",
+      "area": "direito-de-familia",
+      "palavra_chave": "divórcio alto patrimônio",
+      "angulo": "avaliação de quotas, apuração de haveres, planejamento",
+      "status": "publicado",
+      "slug": "divorcio-de-alto-patrimonio-empresa-holding-e-bens-no-exterior",
+      "pubDate": "2026-12-26"
+    },
+    {
+      "titulo": "Pacto antenupcial e escolha do regime de bens",
+      "area": "direito-de-familia",
+      "palavra_chave": "pacto antenupcial",
+      "angulo": "quando vale a pena; separação total; mudança de regime",
+      "status": "publicado",
+      "slug": "pacto-antenupcial-e-mudanca-de-regime-de-bens-como-funciona",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Execução de alimentos: prisão, penhora e protesto",
+      "area": "direito-de-familia",
+      "palavra_chave": "execução de alimentos",
+      "angulo": "rito da prisão x expropriação; acordo",
+      "status": "publicado",
+      "slug": "execucao-de-alimentos-prisao-penhora-e-protesto",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Mudança de nome após o divórcio: como funciona",
+      "area": "direito-de-familia",
+      "palavra_chave": "voltar nome de solteira divórcio",
+      "angulo": "escritura, averbação, documentos",
+      "status": "publicado",
+      "slug": "mudanca-de-nome-apos-o-divorcio-como-funciona",
+      "pubDate": "2026-12-29"
+    },
+    {
+      "titulo": "Casamento ou união estável: diferenças práticas em 2026",
+      "area": "direito-de-familia",
+      "palavra_chave": "casamento ou união estável",
+      "angulo": "efeitos patrimoniais, sucessórios e previdenciários",
+      "status": "publicado",
+      "slug": "casamento-ou-uniao-estavel-diferencas-praticas-em-2026",
+      "pubDate": "2027-01-01"
+    },
+    {
+      "titulo": "Visitas dos avós e convivência familiar: o que diz a lei",
+      "area": "direito-de-familia",
+      "palavra_chave": "direito de visita dos avós",
+      "angulo": "art. 1.589 do Código Civil",
+      "status": "publicado",
+      "slug": "visitas-dos-avos-e-convivencia-familiar-o-que-diz-a-lei",
+      "pubDate": "2027-01-04"
+    },
+    {
+      "titulo": "Interdição e curatela de idoso: quando é necessária",
+      "area": "direito-de-familia",
+      "palavra_chave": "interdição de idoso",
+      "angulo": "tomada de decisão apoiada; procedimento",
+      "status": "publicado",
+      "slug": "interdicao-e-curatela-de-idoso-quando-e-necessaria",
+      "pubDate": "2027-01-07"
+    },
+    {
+      "titulo": "Pensão para ex-cônjuge: quando cabe e por quanto tempo",
+      "area": "direito-de-familia",
+      "palavra_chave": "pensão para ex-mulher",
+      "angulo": "transitoriedade; prova de necessidade",
+      "status": "publicado",
+      "slug": "pensao-para-ex-conjuge-quando-cabe-e-por-quanto-tempo",
+      "pubDate": "2027-01-10"
+    },
+    {
+      "titulo": "Como fazer um inventário: passo a passo em 2026",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "como fazer inventário",
+      "angulo": "extrajudicial x judicial; documentos; prazo de 60 dias e multa",
+      "status": "publicado",
+      "slug": "como-fazer-um-inventario-passo-a-passo-em-2026",
+      "pubDate": "2026-12-12"
+    },
+    {
+      "titulo": "Inventário extrajudicial em Goiânia: requisitos, custos e ITCMD",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "inventário extrajudicial goiânia",
+      "angulo": "emolumentos TJGO por faixa; ITCMD-GO; quando cabe com menores (Res. CNJ 571)",
+      "status": "publicado",
+      "slug": "inventario-extrajudicial-em-goiania-requisitos-custos-e-itcmd",
+      "pubDate": "2026-12-15"
+    },
+    {
+      "titulo": "Inventário em Brasília: custas do TJDFT, cartório e ITCD",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "inventário brasília",
+      "angulo": "faixas de custas; emolumentos; ITCD-DF",
+      "status": "publicado",
+      "slug": "inventario-em-brasilia-custas-do-tjdft-cartorio-e-itcd",
+      "pubDate": "2026-12-18"
+    },
+    {
+      "titulo": "Quanto custa um inventário? Custas, emolumentos e imposto",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "quanto custa um inventário",
+      "angulo": "explicar componentes sem citar honorários",
+      "status": "publicado",
+      "slug": "quanto-custa-um-inventario-custas-emolumentos-e-imposto",
+      "pubDate": "2026-12-21"
+    },
+    {
+      "titulo": "Prazo para abrir inventário: 2 meses e a multa do ITCMD",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "prazo para abrir inventário",
+      "angulo": "art. 611 do CPC; multa estadual",
+      "status": "publicado",
+      "slug": "inventario-prazo-para-abrir-tipos-e-documentos",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Quem tem direito à herança: ordem de vocação hereditária",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "quem tem direito à herança",
+      "angulo": "descendentes, cônjuge, ascendentes, colaterais; herdeiros necessários",
+      "status": "publicado",
+      "slug": "quem-tem-direito-a-heranca-ordem-de-vocacao-meacao-e-heranca",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Meação e herança: qual a diferença na partilha",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "meação e herança diferença",
+      "angulo": "regime de bens; monte-mor",
+      "status": "publicado",
+      "slug": "quem-tem-direito-a-heranca-ordem-de-vocacao-meacao-e-heranca",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Inventário com imóvel financiado ou sem escritura: o que fazer",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "inventário imóvel sem escritura",
+      "angulo": "posse, cessão de direitos, regularização",
+      "status": "publicado",
+      "slug": "inventario-com-imovel-financiado-ou-sem-escritura-o-que-fazer",
+      "pubDate": "2026-12-24"
+    },
+    {
+      "titulo": "Inventário com herdeiro menor ou incapaz: cartório ou juízo?",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "inventário herdeiro menor",
+      "angulo": "Resolução CNJ 571/2024; autorização judicial",
+      "status": "publicado",
+      "slug": "inventario-e-divorcio-com-filho-menor-cartorio-ou-justica",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Testamento: tipos, limites e quando vale a pena",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "testamento como fazer",
+      "angulo": "legítima de 50%; público, cerrado, particular",
+      "status": "publicado",
+      "slug": "testamento-tipos-limites-da-legitima-e-parte-disponivel",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Planejamento sucessório: doação, usufruto, testamento e holding",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "planejamento sucessório",
+      "angulo": "comparar instrumentos; quando NÃO fazer holding",
+      "status": "publicado",
+      "slug": "planejamento-sucessorio-doacao-usufruto-testamento-e-holding",
+      "pubDate": "2026-12-27"
+    },
+    {
+      "titulo": "ITCMD em Goiás: alíquotas, base de cálculo e isenções",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "itcmd goiás",
+      "angulo": "Lei estadual; faixas progressivas; prazo",
+      "status": "publicado",
+      "slug": "itcmd-em-goias-aliquotas-base-de-calculo-e-isencoes",
+      "pubDate": "2026-12-30"
+    },
+    {
+      "titulo": "ITCD no Distrito Federal: como calcular na herança e na doação",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "itcd df",
+      "angulo": "Lei 3.804/2006; alíquotas",
+      "status": "publicado",
+      "slug": "itcd-no-distrito-federal-como-calcular-na-heranca-e-na-doacao",
+      "pubDate": "2027-01-02"
+    },
+    {
+      "titulo": "Sobrepartilha: quando um bem é descoberto depois do inventário",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "sobrepartilha",
+      "angulo": "art. 669 do CPC",
+      "status": "publicado",
+      "slug": "sobrepartilha-quando-um-bem-e-descoberto-depois-do-inventario",
+      "pubDate": "2027-01-05"
+    },
+    {
+      "titulo": "Alvará judicial: saque de valores do falecido sem inventário",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "alvará judicial",
+      "angulo": "Lei 6.858/1980; FGTS, PIS, saldo bancário",
+      "status": "publicado",
+      "slug": "alvara-judicial-saque-de-valores-do-falecido-sem-inventario",
+      "pubDate": "2027-01-08"
+    },
+    {
+      "titulo": "Renúncia e cessão de herança: diferenças e efeitos tributários",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "renúncia de herança",
+      "angulo": "abdicativa x translativa",
+      "status": "publicado",
+      "slug": "renuncia-e-cessao-de-heranca-diferencas-efeitos-e-cuidados",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Inventário negativo: para que serve",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "inventário negativo",
+      "angulo": "casamento, dívidas, prova de ausência de bens",
+      "status": "publicado",
+      "slug": "inventario-negativo-para-que-serve",
+      "pubDate": "2027-01-11"
+    },
+    {
+      "titulo": "Dívidas do falecido: quem paga e até que limite",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "dívidas do falecido herança",
+      "angulo": "forças da herança; habilitação de crédito",
+      "status": "publicado",
+      "slug": "dividas-do-falecido-quem-paga-e-ate-que-limite",
+      "pubDate": "2027-01-13"
+    },
+    {
+      "titulo": "Herança digital: contas, criptomoedas e redes sociais",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "herança digital",
+      "angulo": "o que a lei já regula; prova",
+      "status": "publicado",
+      "slug": "heranca-digital-contas-criptomoedas-e-redes-sociais",
+      "pubDate": "2027-01-15"
+    },
+    {
+      "titulo": "Doação em vida para filhos: adiantamento de legítima e colação",
+      "area": "inventario-e-sucessoes",
+      "palavra_chave": "doação para filhos em vida",
+      "angulo": "art. 544 do Código Civil",
+      "status": "publicado",
+      "slug": "doacao-em-vida-para-filhos-adiantamento-de-heranca-e-colacao",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Processo administrativo disciplinar (PAD): fases, prazos e defesa",
+      "area": "servidor-publico",
+      "palavra_chave": "pad servidor público",
+      "angulo": "Lei 8.112 e Lei 20.756/2020 (GO); direitos; nulidades",
+      "status": "publicado",
+      "slug": "pad-servidor-federal-fases-prazos-e-direito-de-defesa",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Recebi notificação de sindicância: o que fazer nos primeiros dias",
+      "area": "servidor-publico",
+      "palavra_chave": "sindicância servidor público",
+      "angulo": "diferença para PAD; acesso aos autos; defesa",
+      "status": "publicado",
+      "slug": "sindicancia-ou-pad-diferencas-e-o-que-muda-para-o-servidor-do-df",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Estágio probatório: avaliação, exoneração e defesa",
+      "area": "servidor-publico",
+      "palavra_chave": "estágio probatório exoneração",
+      "angulo": "3 anos; contraditório",
+      "status": "publicado",
+      "slug": "estagio-probatorio-avaliacao-exoneracao-e-direito-de-defesa",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Estabilidade do servidor público: o que a reforma administrativa muda",
+      "area": "servidor-publico",
+      "palavra_chave": "estabilidade servidor público",
+      "angulo": "PEC 38/2025 em tramitação; situação atual",
+      "status": "publicado",
+      "slug": "estabilidade-do-servidor-publico-o-que-a-reforma-administrativa-muda",
+      "pubDate": "2026-12-13"
+    },
+    {
+      "titulo": "Reintegração de servidor demitido: quando cabe",
+      "area": "servidor-publico",
+      "palavra_chave": "reintegração servidor público",
+      "angulo": "anulação de PAD; prazo; efeitos financeiros",
+      "status": "publicado",
+      "slug": "reintegracao-de-servidor-demitido-quando-cabe",
+      "pubDate": "2026-12-16"
+    },
+    {
+      "titulo": "Abono de permanência: quem tem direito e como pedir",
+      "area": "servidor-publico",
+      "palavra_chave": "abono de permanência",
+      "angulo": "EC 103/2019; RPPS de GO e União",
+      "status": "publicado",
+      "slug": "abono-de-permanencia-quem-tem-direito-e-como-pedir",
+      "pubDate": "2026-12-19"
+    },
+    {
+      "titulo": "Aposentadoria do servidor público em 2026: regras de transição",
+      "area": "servidor-publico",
+      "palavra_chave": "aposentadoria servidor público 2026",
+      "angulo": "União x Goiás (GoiásPrev); integralidade e paridade",
+      "status": "publicado",
+      "slug": "aposentadoria-do-servidor-publico-em-2026-regras-de-transicao",
+      "pubDate": "2026-12-22"
+    },
+    {
+      "titulo": "Averbação de tempo de INSS no serviço público: como funciona",
+      "area": "servidor-publico",
+      "palavra_chave": "averbação tempo de contribuição servidor",
+      "angulo": "CTC; contagem recíproca",
+      "status": "publicado",
+      "slug": "averbacao-de-tempo-de-inss-no-servico-publico-como-funciona",
+      "pubDate": "2026-12-25"
+    },
+    {
+      "titulo": "Progressão funcional negada ou atrasada: o que fazer",
+      "area": "servidor-publico",
+      "palavra_chave": "progressão funcional servidor",
+      "angulo": "requerimento, prazo, retroativo de 5 anos",
+      "status": "publicado",
+      "slug": "progressao-negada-ou-gratificacao-cortada-o-que-o-servidor-pode-fazer",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Incorporação de gratificação após a EC 103/2019",
+      "area": "servidor-publico",
+      "palavra_chave": "incorporação de gratificação servidor",
+      "angulo": "direito adquirido; parcelas",
+      "status": "publicado",
+      "slug": "incorporacao-de-gratificacao-apos-a-ec-103-2019",
+      "pubDate": "2026-12-28"
+    },
+    {
+      "titulo": "Licença-prêmio não gozada: conversão em dinheiro na aposentadoria",
+      "area": "servidor-publico",
+      "palavra_chave": "licença-prêmio em pecúnia",
+      "angulo": "Goiás e União; prescrição",
+      "status": "publicado",
+      "slug": "licenca-premio-nao-gozada-conversao-em-dinheiro-na-aposentadoria",
+      "pubDate": "2026-12-31"
+    },
+    {
+      "titulo": "Servidor do Estado de Goiás: direitos na Lei 20.756/2020",
+      "area": "servidor-publico",
+      "palavra_chave": "lei 20.756 goiás servidor",
+      "angulo": "estatuto; licenças; regime disciplinar",
+      "status": "publicado",
+      "slug": "servidor-do-estado-de-goias-direitos-na-lei-20-756-2020",
+      "pubDate": "2027-01-03"
+    },
+    {
+      "titulo": "Servidor do GDF: estatuto, PAD e aposentadoria",
+      "area": "servidor-publico",
+      "palavra_chave": "servidor gdf direitos",
+      "angulo": "LC 840/2011 do DF; Iprev-DF",
+      "status": "publicado",
+      "slug": "servidor-do-gdf-estatuto-pad-e-aposentadoria",
+      "pubDate": "2027-01-06"
+    },
+    {
+      "titulo": "Eliminado em concurso público: quando cabe mandado de segurança",
+      "area": "servidor-publico",
+      "palavra_chave": "eliminado concurso público",
+      "angulo": "prazo de 120 dias; TAF, psicotécnico, investigação social, heteroidentificação",
+      "status": "publicado",
+      "slug": "eliminado-em-concurso-publico-quando-cabe-mandado-de-seguranca",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Revisão de aposentadoria do servidor: erros comuns nos proventos",
+      "area": "servidor-publico",
+      "palavra_chave": "revisão de aposentadoria servidor",
+      "angulo": "integralidade, paridade, gratificações; prescrição",
+      "status": "publicado",
+      "slug": "revisao-de-aposentadoria-do-servidor-erros-comuns-nos-proventos",
+      "pubDate": "2027-01-09"
+    },
+    {
+      "titulo": "Data-base e revisão geral anual: o servidor pode cobrar?",
+      "area": "servidor-publico",
+      "palavra_chave": "revisão geral anual servidor",
+      "angulo": "art. 37, X, da CF; posição atual",
+      "status": "publicado",
+      "slug": "data-base-e-revisao-geral-anual-o-servidor-pode-cobrar",
+      "pubDate": "2027-01-12"
+    },
+    {
+      "titulo": "Acumulação de cargos públicos: o que é permitido",
+      "area": "servidor-publico",
+      "palavra_chave": "acumulação de cargos",
+      "angulo": "art. 37, XVI, da CF; saúde e professor",
+      "status": "publicado",
+      "slug": "acumulacao-de-cargos-publicos-o-que-e-permitido-e-como-regularizar",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    },
+    {
+      "titulo": "Remoção e redistribuição de servidor: direitos e limites",
+      "area": "servidor-publico",
+      "palavra_chave": "remoção servidor público",
+      "angulo": "interesse da administração x saúde de familiar",
+      "status": "publicado",
+      "slug": "remocao-e-redistribuicao-de-servidor-direitos-e-limites",
+      "pubDate": "2027-01-14"
+    },
+    {
+      "titulo": "Servidor processado por improbidade: defesa e prazos",
+      "area": "servidor-publico",
+      "palavra_chave": "improbidade administrativa servidor defesa",
+      "angulo": "Lei 8.429 com redação de 2021; dolo",
+      "status": "publicado",
+      "slug": "servidor-processado-por-improbidade-defesa-e-prazos",
+      "pubDate": "2027-01-16"
+    },
+    {
+      "titulo": "Desconto indevido no contracheque do servidor: como contestar",
+      "area": "servidor-publico",
+      "palavra_chave": "desconto indevido contracheque servidor",
+      "angulo": "empréstimos, associações, reposição ao erário",
+      "status": "publicado",
+      "slug": "progressao-negada-ou-gratificacao-cortada-o-que-o-servidor-pode-fazer",
+      "data": "2026-12-11",
+      "origem": "escrito à mão no lançamento"
+    }
+  ]
+}

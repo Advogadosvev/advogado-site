@@ -1,0 +1,3 @@
+Story 1: "Servidor do Estado de Goiás: direitos na Lei 20.756/2020" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "A Lei 8.112/1990 vale para o servidor do Estado de Goiás?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

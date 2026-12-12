@@ -1,0 +1,3 @@
+Story 1: "Progressão negada ou gratificação cortada: o que o servidor pode fazer" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "A administração pode cortar uma gratificação que eu recebo há anos?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

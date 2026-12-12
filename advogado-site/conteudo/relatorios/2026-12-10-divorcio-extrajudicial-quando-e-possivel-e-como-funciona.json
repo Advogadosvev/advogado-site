@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-10",
+  "tema": "Divórcio extrajudicial em Goiânia: requisitos, cartório e documentos",
+  "slug": "divorcio-extrajudicial-quando-e-possivel-e-como-funciona",
+  "aprovado": true,
+  "travas": {
+    "ok": true,
+    "erros": [],
+    "avisos": [],
+    "palavras": 756,
+    "citacoes": 4
+  },
+  "revisao": {
+    "nota": 9,
+    "itens": {},
+    "problemas": []
+  },
+  "modelo": "claude-sonnet-5-5",
+  "dry": true
+}

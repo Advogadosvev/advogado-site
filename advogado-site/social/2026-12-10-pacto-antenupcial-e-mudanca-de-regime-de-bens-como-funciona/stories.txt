@@ -1,0 +1,3 @@
+Story 1: "Pacto antenupcial e mudança de regime de bens: como funciona" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Se não fizer pacto, qual regime vale?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

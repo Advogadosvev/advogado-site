@@ -1,0 +1,3 @@
+Story 1: "Inventário: prazo para abrir, judicial ou em cartório e documentos" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Qual é o prazo para abrir o inventário?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

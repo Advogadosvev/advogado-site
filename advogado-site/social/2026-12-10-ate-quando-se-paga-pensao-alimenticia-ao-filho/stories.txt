@@ -1,0 +1,3 @@
+Story 1: "Até quando se paga pensão alimentícia ao filho?" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "A pensão acaba automaticamente quando o filho faz 18 anos?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

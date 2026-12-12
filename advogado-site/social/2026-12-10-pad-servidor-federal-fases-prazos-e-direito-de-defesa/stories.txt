@@ -1,0 +1,3 @@
+Story 1: "PAD do servidor federal: fases, prazos e direito de defesa" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Qual é a diferença entre sindicância e PAD?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

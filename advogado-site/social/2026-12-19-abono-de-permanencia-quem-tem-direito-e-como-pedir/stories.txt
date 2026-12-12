@@ -1,0 +1,3 @@
+Story 1: "Abono de permanência: quem tem direito e como pedir" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "O que é o abono de permanência?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

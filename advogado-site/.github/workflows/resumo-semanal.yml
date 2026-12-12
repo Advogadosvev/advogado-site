@@ -1,0 +1,18 @@
+name: Resumo semanal dos artigos
+on:
+  schedule:
+    - cron: '0 21 * * 5'     # sextas, 18h de Brasília
+  workflow_dispatch:
+permissions: { contents: read, issues: write }
+jobs:
+  resumo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/resumo-semanal.mjs
+      - name: Abrir issue com o resumo
+        if: hashFiles('conteudo/resumo-semanal.md') != ''
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh issue create --title "Resumo semanal dos artigos ($(date +%d/%m/%Y))" --body-file conteudo/resumo-semanal.md

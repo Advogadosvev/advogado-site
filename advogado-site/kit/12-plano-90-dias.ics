@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//advogado-site//plano 90 dias//PT
+X-WR-CALNAME:Plano de 90 dias - Leandro
+BEGIN:VEVENT
+SUMMARY:Segunda: fila editorial e resumo da semana
+DTSTART:20261215T090000
+DTEND:20261215T094500
+DTSTAMP:20261210T180000Z
+UID:0770b403-6537-4cbb-9278-7b88039652a0@advogado-site
+RRULE:FREQ=WEEKLY;COUNT=12
+DESCRIPTION:Abrir conteudo/fila.json\, conferir os 2 artigos que o robô v
+ ai gerar na semana\, ler a issue "Resumo semanal" no GitHub e corrigir o q
+ ue for apontado. Atualizar a planilha CRM (kit 07).
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Quarta: publicar carrossel no Instagram
+DTSTART:20261217T120000
+DTEND:20261217T123000
+DTSTAMP:20261210T180000Z
+UID:1289adb6-f185-4604-bceb-513af6f44393@advogado-site
+RRULE:FREQ=WEEKLY;COUNT=12
+DESCRIPTION:Postar a pasta social/ da semana (5 lâminas + legenda.txt). R
+ esponder comentários e DMs no mesmo dia.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Terça: abrir caixinha de perguntas nos stories
+DTSTART:20261216T180000
+DTEND:20261216T181500
+DTSTAMP:20261210T180000Z
+UID:2e3226dc-7cb0-408f-8ac8-17339394de4c@advogado-site
+RRULE:FREQ=WEEKLY;COUNT=12
+DESCRIPTION:Story "Dúvida sobre divórcio\, inventário ou servidor? Perg
+ unte aqui". Responder de quarta a sexta com os stories de social/stories/.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sexta: avaliações\, indicações e métricas
+DTSTART:20261219T160000
+DTEND:20261219T164500
+DTSTAMP:20261210T180000Z
+UID:a56d6d9c-ec9c-471a-bd5b-4fe56f404255@advogado-site
+RRULE:FREQ=WEEKLY;COUNT=12
+DESCRIPTION:Pedir avaliação no Google aos clientes atendidos na semana (
+ kit 05). Enviar 2 mensagens da rede de indicação (kit 04). Anotar contat
+ os\, origem e fechamentos na planilha\; conferir Google Ads e Search Conso
+ le.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 1: site no ar\, GBP criado\, WhatsApp Business ativo
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261210T180000Z
+UID:df184ac0-e1bd-405d-9c8b-0dd3dac6a285@advogado-site
+DESCRIPTION:Repositório público + Pages\; Google Business Profile como p
+ restador de serviços\; WhatsApp Business com saudação e respostas rápi
+ das (kit 02 e 09)\; secret ANTHROPIC_API_KEY.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 1: Search Console e Instagram
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261210T180000Z
+UID:22855960-7221-4b56-b0d4-0e59dd4d057d@advogado-site
+DESCRIPTION:Verificar o site no Google Search Console\, enviar sitemap-ind
+ ex.xml\; criar perfil do Instagram com bio do kit 09\; publicar post 01 de
+  social/lancamento.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 2: 9 posts de lançamento em andamento
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+DTSTAMP:20261210T180000Z
+UID:c88c3c55-fecb-4ea5-b19c-627ffe50e8ea@advogado-site
+DESCRIPTION:Um post de social/lancamento a cada 2 dias até a semana 3. Pe
+ dir a 10 contatos próximos que sigam e avaliem o GBP.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 3: rede de indicação
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261210T180000Z
+UID:6192166e-aae7-457c-bde8-9488d1086583@advogado-site
+DESCRIPTION:Enviar a mensagem do kit 04 a 5 contadores\, 3 cartórios\, 3 
+ imobiliárias e 2 sindicatos de servidores. Registrar na planilha.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 4: ligar o Google Ads
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20261210T180000Z
+UID:0f470a5e-5e87-434c-bb26-6e8b7f69f0bf@advogado-site
+DESCRIPTION:Importar kit/11-google-ads-importar.csv no Google Ads Editor\;
+  orçamento R$ 5/dia\; conferir conversões em 2 semanas.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 5: primeira revisão de métricas
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DTSTAMP:20261210T180000Z
+UID:1cf21369-14fd-447b-bd3e-a3ea4975552d@advogado-site
+DESCRIPTION:Comparar contatos por canal (planilha) com metas da aba Metas.
+  Cortar ou reforçar canais.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 7: revisar fila editorial
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261210T180000Z
+UID:8653baeb-6c8a-4ad5-a268-06e28b09529c@advogado-site
+DESCRIPTION:Ler os artigos gerados até aqui\; ajustar conteudo/fila.json 
+ com dúvidas reais dos clientes.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 9: LinkedIn e artigos de servidor
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+DTSTAMP:20261210T180000Z
+UID:d13fd989-6b3a-4977-abed-89e32d1cd554@advogado-site
+DESCRIPTION:Publicar no LinkedIn 1 artigo de servidor por semana com o res
+ umo do kit 09\; abordar 2 associações de servidores.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 11: pedir avaliações e depoimentos
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+DTSTAMP:20261210T180000Z
+UID:63732290-973e-4580-80a8-d38e03134a3e@advogado-site
+DESCRIPTION:Meta: 10 avaliações no GBP. Depoimentos só com autorizaçã
+ o e sem caso concreto.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Semana 13: balanço dos 90 dias
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+DTSTAMP:20261210T180000Z
+UID:0ac8c3c3-b5c3-40d5-ab71-66251b32e652@advogado-site
+DESCRIPTION:Fechamentos por área\, custo por cliente\, canal que mais con
+ verteu. Decidir domínio próprio (.adv.br) e número definitivo.
+END:VEVENT
+END:VCALENDAR

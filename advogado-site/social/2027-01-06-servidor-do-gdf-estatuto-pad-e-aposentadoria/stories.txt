@@ -1,0 +1,3 @@
+Story 1: "Servidor do GDF: estatuto, PAD e aposentadoria" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Qual lei rege o servidor do GDF?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

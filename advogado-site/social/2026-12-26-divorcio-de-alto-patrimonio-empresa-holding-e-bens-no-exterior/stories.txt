@@ -1,0 +1,3 @@
+Story 1: "Divórcio de alto patrimônio: empresa, holding e bens no exterior" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "As quotas da empresa entram na partilha do divórcio?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

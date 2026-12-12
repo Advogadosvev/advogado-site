@@ -1,0 +1,87 @@
+{
+  "_comentario": "Nove primeiros posts do feed (3 de apresentação + 2 por área). Renderizar com: npm run lancamento. Ordem sugerida de publicação: 1 a 9, um a cada dois dias.",
+  "saida": "social/lancamento",
+  "posts": [
+    { "slug": "apresentacao", "hashtags": ["advogado", "brasilia", "goiania", "direitodefamilia", "servidorpublico"],
+      "laminas": [
+        { "k": "Apresentação", "t": "Leandro Vilela, advogado. OAB/DF 53.678.", "p": "Direito de família, inventário e sucessões e direito do servidor público." },
+        { "n": "1", "t": "Família", "p": "Divórcio em cartório ou na Justiça, guarda, convivência, pensão e união estável." },
+        { "n": "2", "t": "Inventário e sucessões", "p": "Inventário judicial e extrajudicial, partilha, testamento e planejamento sucessório." },
+        { "n": "3", "t": "Servidor público", "p": "Defesa em PAD e sindicância, progressão, gratificações, aposentadoria e concursos." },
+        { "k": "Como funciona", "t": "Atendimento com hora marcada em Brasília e Goiânia, e por vídeo para todo o Brasil.", "p": "Primeiro contato pelo WhatsApp, no link da bio." }
+      ],
+      "legenda": "Olá. Sou Leandro Vilela, advogado inscrito na OAB/DF (53.678).\n\nAtuo em três frentes: direito de família, inventário e sucessões e direito do servidor público. Atendo com hora marcada em Brasília e em Goiânia, e por videoconferência para qualquer cidade do país.\n\nNeste perfil vou publicar conteúdo informativo sobre esses temas, em linguagem simples: como funciona um divórcio em cartório, o que muda na partilha conforme o regime de bens, quais são os prazos de um inventário, o que fazer ao receber a notificação de um PAD.\n\nSe quiser conversar sobre a sua situação, o WhatsApp está no link da bio." },
+    { "slug": "como-funciona-o-atendimento", "hashtags": ["advogado", "atendimentoonline", "brasilia", "goiania"],
+      "laminas": [
+        { "k": "Como funciona", "t": "Como é o atendimento, do primeiro contato ao fim do caso", "p": "Arraste →" },
+        { "n": "1", "t": "Primeiro contato", "p": "Você descreve a situação pelo WhatsApp. Resposta inicial em até um dia útil." },
+        { "n": "2", "t": "Conversa inicial", "p": "Por vídeo ou presencial, com hora marcada. Entendo o caso e indico o caminho possível." },
+        { "n": "3", "t": "Proposta por escrito", "p": "Honorários e escopo definidos antes da contratação. Sem surpresa." },
+        { "k": "Durante o caso", "t": "Relatório de andamento a cada etapa relevante, em linguagem direta.", "p": "WhatsApp no link da bio." }
+      ],
+      "legenda": "Muita gente adia procurar um advogado por não saber como funciona. O meu atendimento segue quatro passos:\n\n1. Primeiro contato pelo WhatsApp, com resposta inicial em até um dia útil.\n2. Conversa inicial por vídeo ou presencial, com hora marcada, para entender a situação e indicar o caminho possível (cartório ou Justiça, consensual ou litigioso, recurso administrativo ou ação).\n3. Proposta de honorários por escrito, com escopo definido, antes de qualquer contratação.\n4. Durante o caso, relatório de andamento a cada etapa relevante.\n\nAtendimento em Brasília, Goiânia e por vídeo para todo o Brasil." },
+    { "slug": "por-que-conteudo-informativo", "hashtags": ["direito", "informacao", "advogado"],
+      "laminas": [
+        { "k": "Por que este perfil existe", "t": "Dúvida jurídica não resolvida vira problema maior depois.", "p": "Arraste →" },
+        { "k": "O que você vai encontrar aqui", "t": "Explicações em linguagem comum sobre divórcio, inventário, pensão, PAD e concursos.", "p": "Com base na lei, sem promessa e sem juridiquês." },
+        { "k": "O que você não vai encontrar", "t": "Preço, garantia de resultado ou caso de cliente.", "p": "O Código de Ética da advocacia proíbe, e com razão." },
+        { "k": "Para lembrar", "t": "Conteúdo informativo não substitui a análise do seu caso.", "p": "Cada situação tem detalhes que só a conversa revela." },
+        { "k": "Artigos completos", "t": "No site, link na bio.", "p": "Novos artigos toda semana." }
+      ],
+      "legenda": "Por que um advogado publica conteúdo informativo?\n\nPorque boa parte das pessoas que me procuram chega com dúvidas básicas que poderiam ter sido esclarecidas antes: se o divórcio pode ser em cartório, qual é o prazo do inventário, se a sindicância pode demitir.\n\nAqui você vai encontrar explicações em linguagem comum, com base na lei. Não vai encontrar preço, garantia de resultado nem caso de cliente: o Código de Ética da advocacia proíbe, e a proibição faz sentido.\n\nO conteúdo é informativo e não substitui a análise do caso concreto. Os artigos completos estão no site, no link da bio." },
+    { "slug": "divorcio-cartorio-ou-justica", "hashtags": ["divorcio", "divorcioextrajudicial", "direitodefamilia", "cartorio"],
+      "laminas": [
+        { "k": "Direito de família", "t": "Divórcio: cartório ou Justiça?", "p": "Três perguntas decidem. Arraste →" },
+        { "n": "1", "t": "Há acordo sobre tudo?", "p": "Fim do casamento, bens, nome. Sem acordo, a via é judicial." },
+        { "n": "2", "t": "Há filhos menores ou incapazes?", "p": "Se sim, o divórcio é judicial mesmo com acordo (art. 733 do CPC)." },
+        { "n": "3", "t": "Há advogado?", "p": "A escritura em cartório exige assistência de advogado, que assina o ato." },
+        { "k": "Resumo", "t": "Acordo + sem filhos menores + advogado = cartório.", "p": "Artigo completo no link da bio." }
+      ],
+      "legenda": "Divórcio em cartório ou na Justiça? Três perguntas decidem.\n\n1. Há acordo sobre tudo (fim do casamento, partilha, uso do nome)? Sem acordo, a via é judicial.\n2. Há filhos menores ou incapazes? Se sim, o divórcio é judicial mesmo com acordo, porque o Ministério Público precisa participar (art. 733 do CPC).\n3. Há advogado? A escritura em cartório exige assistência de advogado, que assina o ato com o casal.\n\nAcordo, sem filhos menores e com advogado: cartório. Em geral, poucos dias após a entrega dos documentos.\n\nO artigo completo, com a lista de documentos, está no site (link na bio)." },
+    { "slug": "pensao-como-se-calcula", "hashtags": ["pensaoalimenticia", "alimentos", "direitodefamilia", "guarda"],
+      "laminas": [
+        { "k": "Direito de família", "t": "Pensão alimentícia: não existe percentual fixo na lei.", "p": "O que a Justiça considera. Arraste →" },
+        { "n": "1", "t": "Necessidade de quem recebe", "p": "Escola, saúde, moradia, alimentação, lazer compatível com a condição da família." },
+        { "n": "2", "t": "Possibilidade de quem paga", "p": "Renda, despesas próprias, outros filhos. Sem desfalque do necessário ao próprio sustento." },
+        { "n": "3", "t": "Proporcionalidade", "p": "Os dois pais contribuem, na proporção dos recursos de cada um (art. 1.694 do Código Civil)." },
+        { "k": "Mudou a situação?", "t": "A pensão pode ser revista, para mais ou para menos.", "p": "Artigo completo no link da bio." }
+      ],
+      "legenda": "\"Pensão é 30% do salário\"? Não existe percentual fixo na lei.\n\nO Código Civil (art. 1.694 e seguintes) manda fixar os alimentos na proporção das necessidades de quem recebe e dos recursos de quem paga. Na prática, o juiz olha para:\n\n1. As necessidades da criança: escola, saúde, moradia, alimentação, lazer compatível com a condição da família.\n2. A possibilidade de quem paga: renda, despesas próprias, outros filhos.\n3. A proporcionalidade entre os dois pais, porque ambos contribuem.\n\nSe a situação financeira mudar, de qualquer dos lados, a pensão pode ser revista.\n\nO artigo completo, com o que fazer quando a pensão não é paga, está no site (link na bio)." },
+    { "slug": "inventario-prazo-2-meses", "hashtags": ["inventario", "heranca", "sucessoes", "itcmd"],
+      "laminas": [
+        { "k": "Inventário e sucessões", "t": "Inventário: o prazo para abrir é de 2 meses.", "p": "E o atraso custa. Arraste →" },
+        { "n": "1", "t": "Dois meses do falecimento", "p": "É o prazo do art. 611 do CPC para dar entrada no inventário." },
+        { "n": "2", "t": "Atrasou? Multa sobre o imposto", "p": "A legislação estadual costuma prever multa sobre o ITCMD pela abertura fora do prazo." },
+        { "n": "3", "t": "Cartório ou Justiça", "p": "Herdeiros capazes e de acordo, sem testamento: cartório. Menor, desacordo ou testamento: em regra, judicial." },
+        { "k": "Para começar", "t": "Certidão de óbito, documentos dos herdeiros e dos bens.", "p": "Lista completa no link da bio." }
+      ],
+      "legenda": "Alguém da família faleceu e ninguém quer falar de inventário. Mas o prazo corre.\n\n1. O art. 611 do CPC fixa em dois meses, contados do falecimento, o prazo para abrir o inventário.\n2. Abrir fora do prazo costuma gerar multa sobre o imposto de transmissão (ITCMD em Goiás, ITCD no DF), conforme a legislação de cada Estado.\n3. Com herdeiros capazes, de acordo e sem testamento, o inventário pode ser feito em cartório. Com herdeiro menor, desacordo ou testamento, em regra é judicial.\n\nPara começar: certidão de óbito, documentos dos herdeiros e dos bens. A lista completa está no artigo do site (link na bio)." },
+    { "slug": "testamento-metade-livre", "hashtags": ["testamento", "heranca", "planejamentosucessorio", "sucessoes"],
+      "laminas": [
+        { "k": "Inventário e sucessões", "t": "Testamento: você só decide sobre metade.", "p": "Se tiver herdeiros necessários. Arraste →" },
+        { "n": "1", "t": "Quem são os herdeiros necessários", "p": "Descendentes, ascendentes e cônjuge (art. 1.845 do Código Civil)." },
+        { "n": "2", "t": "A legítima é deles", "p": "Metade da herança pertence a eles por lei (art. 1.846). O testamento não alcança essa parte." },
+        { "n": "3", "t": "A outra metade é livre", "p": "Pode ir para um filho, um amigo, uma instituição. Inclusive para reforçar a parte de um herdeiro." },
+        { "k": "Sem herdeiros necessários?", "t": "Aí a liberdade é total.", "p": "Artigo completo no link da bio." }
+      ],
+      "legenda": "\"Vou deixar tudo para quem eu quiser.\" Se você tiver filhos, pais vivos ou cônjuge, não vai.\n\n1. O Código Civil chama de herdeiros necessários os descendentes, os ascendentes e o cônjuge (art. 1.845).\n2. Metade da herança, a legítima, pertence a eles por lei (art. 1.846). Testamento não alcança essa parte.\n3. A outra metade, a parte disponível, é livre: pode ir para um filho específico, um amigo, uma instituição.\n\nQuem não tem herdeiros necessários pode dispor de tudo.\n\nO artigo sobre tipos de testamento e seus limites está no site (link na bio)." },
+    { "slug": "notificacao-de-pad", "hashtags": ["servidorpublico", "pad", "sindicancia", "concursopublico"],
+      "laminas": [
+        { "k": "Servidor público", "t": "Recebeu notificação de sindicância ou PAD?", "p": "Quatro cuidados nos primeiros dias. Arraste →" },
+        { "n": "1", "t": "Identifique o que é", "p": "Sindicância não demite. Demissão exige processo disciplinar (art. 146 da Lei 8.112/1990)." },
+        { "n": "2", "t": "Anote a data da ciência", "p": "Todos os prazos de defesa e de recurso contam a partir dela." },
+        { "n": "3", "t": "Peça vista dos autos", "p": "É direito seu (art. 113 da Lei 8.112/1990). Não declare nada antes de conhecer a acusação." },
+        { "k": "Lembre", "t": "O que você diz na sindicância vai para o PAD.", "p": "Artigo completo no link da bio." }
+      ],
+      "legenda": "Recebeu notificação de sindicância ou de PAD? Quatro cuidados nos primeiros dias:\n\n1. Identifique o que é. Sindicância, no regime federal, só pode resultar em arquivamento, advertência, suspensão de até 30 dias ou abertura de PAD. Demissão exige processo disciplinar (art. 146 da Lei 8.112/1990).\n2. Anote a data em que você tomou ciência. Os prazos contam a partir dela.\n3. Peça vista dos autos (art. 113 da Lei 8.112/1990) e não preste declarações antes de conhecer a acusação.\n4. Lembre que os autos da sindicância integram o PAD (art. 154). O que se diz ali, fica.\n\nServidor do GDF segue a LC 840/2011, com regras próprias. O artigo completo está no site (link na bio)." },
+    { "slug": "eliminado-concurso-120-dias", "hashtags": ["concursopublico", "mandadodeseguranca", "concurseiro", "servidorpublico"],
+      "laminas": [
+        { "k": "Concurso público", "t": "Eliminado do concurso? O relógio já começou.", "p": "Arraste →" },
+        { "n": "120", "t": "dias para o mandado de segurança", "p": "Contados da ciência da eliminação (art. 23 da Lei 12.016/2009). O recurso administrativo não para o prazo." },
+        { "k": "O que o juiz examina", "t": "Se o edital e a lei foram respeitados.", "p": "Em regra, não corrige nota nem substitui a banca." },
+        { "k": "Liminar", "t": "É possível pedir para continuar nas etapas enquanto o processo corre.", "p": "Art. 7º, III, da Lei 12.016/2009." },
+        { "k": "Guarde tudo", "t": "Edital, inscrição, resultado, laudo, recurso e resposta.", "p": "Artigo completo no link da bio." }
+      ],
+      "legenda": "Eliminado em etapa de concurso público? O prazo para questionar na Justiça é curto.\n\nO mandado de segurança deve ser impetrado em até 120 dias contados da ciência da eliminação (art. 23 da Lei 12.016/2009). O recurso administrativo não suspende esse prazo.\n\nO juiz examina se o edital e a lei foram respeitados: exigência não prevista, critério subjetivo sem motivação, exame médico ou psicológico sem critérios objetivos. Em regra, não corrige nota nem substitui a banca.\n\nÉ possível pedir liminar para continuar nas etapas enquanto o processo corre (art. 7º, III, da Lei 12.016/2009).\n\nGuarde edital, inscrição, resultado, laudo, recurso e resposta. O artigo completo está no site (link na bio)." }
+  ]
+}

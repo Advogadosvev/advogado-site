@@ -1,0 +1,3 @@
+Story 1: "Inventário extrajudicial em Goiânia: requisitos, custos e ITCMD" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Quando é possível fazer inventário em cartório em Goiânia?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

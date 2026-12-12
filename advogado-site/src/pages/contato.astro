@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../../site.config.mjs';
+const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+const zap = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent('Olá, vim pelo site e gostaria de agendar uma consulta.')}`;
+---
+<Base title={`Contato | ${site.nome}`} description={`Agende uma consulta com ${site.nome}, ${site.oab}. ${site.atendimento}.`}>
+  <section><div class="wrap artigo">
+    <h1>Agendar consulta</h1>
+    <p>Descreva sua situação em poucas linhas. A resposta inicial é feita em até um dia útil.</p>
+    <p><a class="btn ouro" href={zap} rel="nofollow">Falar no WhatsApp</a></p>
+    <h2>Ou envie um e-mail</h2>
+    <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+    <h2>Atendimento</h2>
+    <p>{site.atendimento}.</p>
+    <div class="aviso">As informações enviadas são tratadas com sigilo profissional (art. 7º, II, da Lei 8.906/1994) e usadas apenas para o atendimento, conforme a <a href={`${base}/privacidade`}>política de privacidade</a>.</div>
+  </div></section>
+</Base>

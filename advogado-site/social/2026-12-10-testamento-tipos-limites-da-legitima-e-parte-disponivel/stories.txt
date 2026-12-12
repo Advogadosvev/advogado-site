@@ -1,0 +1,3 @@
+Story 1: "Testamento: tipos, limites da legítima e parte disponível" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Posso deixar todos os meus bens para quem eu quiser?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

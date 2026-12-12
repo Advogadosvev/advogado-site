@@ -1,0 +1,3 @@
+Story 1: "Averbação de tempo de INSS no serviço público: como funciona" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Tempo de trabalho na iniciativa privada conta para a aposentadoria do servidor?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

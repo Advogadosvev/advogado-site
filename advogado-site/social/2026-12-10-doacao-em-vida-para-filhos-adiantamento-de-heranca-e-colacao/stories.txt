@@ -1,0 +1,3 @@
+Story 1: "Doação em vida para filhos: adiantamento de herança e colação" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Doei um imóvel a um filho. Ele vai ter que devolver no inventário?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

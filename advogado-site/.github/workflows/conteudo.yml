@@ -1,0 +1,63 @@
+name: Gerar artigo (automático)
+on:
+  schedule:
+    - cron: '0 11 * * 2,5'     # terças e sextas, 08h de Brasília
+  workflow_dispatch:
+    inputs:
+      tema: { description: 'Tema livre (opcional; senão usa a fila)', required: false }
+      area: { description: 'Slug da área (com tema livre)', required: false }
+permissions: { contents: write, issues: write }
+concurrency: { group: conteudo, cancel-in-progress: false }
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Atualizar textos legais (Planalto)
+        run: npm run leis || echo "usando textos já baixados"
+      - name: Gerar artigo com travas
+        id: gerar
+        env: { ANTHROPIC_API_KEY: '${{ secrets.ANTHROPIC_API_KEY }}' }
+        run: |
+          set +e
+          if [ -n "${{ inputs.tema }}" ]; then node scripts/gerar-artigo.mjs --tema "${{ inputs.tema }}" --area "${{ inputs.area }}"; else node scripts/gerar-artigo.mjs; fi
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+      - name: Imagens e legenda para redes
+        if: steps.gerar.outputs.codigo == '0'
+        run: npx playwright install --with-deps chromium && npm run social
+      - name: Conferir build
+        if: steps.gerar.outputs.codigo == '0'
+        run: npm run build
+      - name: Commit e push (publicação automática)
+        if: steps.gerar.outputs.codigo == '0' && vars.REVISAO_MANUAL != 'true'
+        run: |
+          git config user.name "robo-conteudo" && git config user.email "robo@users.noreply.github.com"
+          git add -A src/content/blog public/capas social conteudo
+          git commit -m "artigo: $(node -e "console.log(JSON.parse(require('fs').readFileSync('conteudo/ultimo.json')).titulo)")" || exit 0
+          git push
+      - name: Abrir pull request para revisão (REVISAO_MANUAL=true)
+        if: steps.gerar.outputs.codigo == '0' && vars.REVISAO_MANUAL == 'true'
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "robo-conteudo" && git config user.email "robo@users.noreply.github.com"
+          SLUG=$(node -e "console.log(JSON.parse(require('fs').readFileSync('conteudo/ultimo.json')).slug)")
+          TITULO=$(node -e "console.log(JSON.parse(require('fs').readFileSync('conteudo/ultimo.json')).titulo)")
+          git checkout -b "artigo/$SLUG"
+          git add -A src/content/blog public/capas social conteudo
+          git commit -m "artigo (aguardando revisão): $TITULO" || exit 0
+          git push -u origin "artigo/$SLUG"
+          gh pr create --title "Revisar artigo: $TITULO" --body "Artigo gerado automaticamente. Leia o arquivo em src/content/blog, corrija se necessário e aprove o merge para publicar."
+      - name: Abrir issue se rejeitado
+        if: steps.gerar.outputs.codigo == '3'
+        run: |
+          git config user.name "robo-conteudo" && git config user.email "robo@users.noreply.github.com"
+          git add -A conteudo && git commit -m "conteudo: artigo rejeitado pelas travas" && git push || true
+          REL=$(ls -t conteudo/relatorios/*.json | head -1)
+          gh issue create --title "Artigo rejeitado pelas travas ($(date +%F))" --body "$(printf 'Relatório: %s\n\n```json\n%s\n```' "$REL" "$(cat "$REL")")"
+        env: { GH_TOKEN: '${{ github.token }}' }
+      - name: Falha de API ou configuração
+        if: steps.gerar.outputs.codigo != '0' && steps.gerar.outputs.codigo != '3'
+        run: exit 1

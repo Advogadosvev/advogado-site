@@ -1,0 +1,3 @@
+Story 1: "Inventário com imóvel financiado ou sem escritura: o que fazer" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Imóvel sem escritura entra no inventário?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

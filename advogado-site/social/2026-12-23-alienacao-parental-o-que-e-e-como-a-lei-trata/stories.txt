@@ -1,0 +1,3 @@
+Story 1: "Alienação parental: o que é e como a lei trata" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "O que é alienação parental segundo a lei?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

@@ -1,0 +1,3 @@
+Story 1: "Licença-prêmio não gozada: conversão em dinheiro na aposentadoria" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "A Lei 8.112 ainda prevê licença-prêmio?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

@@ -1,0 +1,220 @@
+{
+  "_comentario": "Leis que o validador usa para conferir artigos citados. 'sigla' é o que aparece nos textos ('art. 1.571 do CC'). URL do Planalto (texto compilado).",
+  "leis": [
+    {
+      "sigla": "CC",
+      "nomes": [
+        "código civil",
+        "cc",
+        "cc/2002",
+        "lei 10.406/2002",
+        "lei nº 10.406"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+      "sigla": "CPC",
+      "nomes": [
+        "código de processo civil",
+        "cpc",
+        "cpc/2015",
+        "lei 13.105/2015",
+        "lei nº 13.105"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+    },
+    {
+      "sigla": "CF",
+      "nomes": [
+        "constituição federal",
+        "constituição",
+        "cf",
+        "cf/88",
+        "crfb"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "sigla": "CDC",
+      "nomes": [
+        "código de defesa do consumidor",
+        "cdc",
+        "lei 8.078/1990",
+        "lei nº 8.078"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+    },
+    {
+      "sigla": "L8112",
+      "nomes": [
+        "lei 8.112/1990",
+        "lei nº 8.112",
+        "lei 8.112",
+        "estatuto dos servidores federais"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm"
+    },
+    {
+      "sigla": "L8906",
+      "nomes": [
+        "lei 8.906/1994",
+        "lei nº 8.906",
+        "lei 8.906",
+        "estatuto da advocacia",
+        "eaoab"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm"
+    },
+    {
+      "sigla": "L13709",
+      "nomes": [
+        "lgpd",
+        "lei 13.709/2018",
+        "lei nº 13.709"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+      "sigla": "L6015",
+      "nomes": [
+        "lei de registros públicos",
+        "lei 6.015/1973",
+        "lei nº 6.015"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+    },
+    {
+      "sigla": "L5478",
+      "nomes": [
+        "lei de alimentos",
+        "lei 5.478/1968",
+        "lei nº 5.478"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l5478.htm"
+    },
+    {
+      "sigla": "L11340",
+      "nomes": [
+        "lei maria da penha",
+        "lei 11.340/2006",
+        "lei nº 11.340"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+    },
+    {
+      "sigla": "L8213",
+      "nomes": [
+        "lei 8.213/1991",
+        "lei nº 8.213",
+        "lei de benefícios da previdência"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+    },
+    {
+      "sigla": "L9656",
+      "nomes": [
+        "lei dos planos de saúde",
+        "lei 9.656/1998",
+        "lei nº 9.656"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm"
+    },
+    {
+      "sigla": "L8245",
+      "nomes": [
+        "lei do inquilinato",
+        "lei 8.245/1991",
+        "lei nº 8.245"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm"
+    },
+    {
+      "sigla": "CLT",
+      "nomes": [
+        "clt",
+        "consolidação das leis do trabalho",
+        "decreto-lei 5.452/1943"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+    },
+    {
+      "sigla": "L12016",
+      "nomes": [
+        "lei do mandado de segurança",
+        "lei 12.016/2009",
+        "lei nº 12.016"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm"
+    },
+    {
+      "sigla": "L9784",
+      "nomes": [
+        "lei do processo administrativo",
+        "lei 9.784/1999",
+        "lei nº 9.784"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+      "sigla": "L12318",
+      "nomes": [
+        "lei 12.318/2010",
+        "lei nº 12.318",
+        "lei 12.318",
+        "lei da alienação parental"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm"
+    },
+    {
+      "sigla": "L6858",
+      "nomes": [
+        "lei 6.858/1980",
+        "lei nº 6.858",
+        "lei 6.858"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6858.htm"
+    },
+    {
+      "sigla": "L8429",
+      "nomes": [
+        "lei 8.429/1992",
+        "lei nº 8.429",
+        "lei 8.429",
+        "lei de improbidade administrativa"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+    },
+    {
+      "sigla": "EC103",
+      "nomes": [
+        "emenda constitucional 103/2019",
+        "ec 103/2019",
+        "ec 103",
+        "emenda constitucional nº 103"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+    },
+    {
+      "sigla": "L13146",
+      "nomes": [
+        "lei 13.146/2015",
+        "lei nº 13.146",
+        "lei 13.146",
+        "lei brasileira de inclusão",
+        "estatuto da pessoa com deficiência"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+    },
+    {
+      "sigla": "LC840DF",
+      "nomes": [
+        "lei complementar 840/2011",
+        "lc 840/2011",
+        "lc 840",
+        "lei complementar 840",
+        "lei complementar nº 840"
+      ],
+      "url": "https://www.sinj.df.gov.br/sinj/Norma/70196/Lei_Complementar_840_23_12_2011.html"
+    }
+  ]
+}

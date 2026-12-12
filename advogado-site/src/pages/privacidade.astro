@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../../site.config.mjs';
+---
+<Base title={`Política de privacidade | ${site.nome}`} description="Como os dados pessoais enviados pelo site são tratados, nos termos da LGPD.">
+  <section><div class="wrap artigo">
+    <h1>Política de privacidade</h1>
+    <p>Este site é mantido por {site.nome}, {site.oab}, controlador dos dados pessoais aqui tratados, nos termos da Lei 13.709/2018 (LGPD).</p>
+    <h2>Dados coletados</h2>
+    <p>Nome, telefone, e-mail e a descrição da situação que você envia por WhatsApp ou e-mail. O site não usa cookies de rastreamento próprios; estatísticas de acesso, quando ativas, são anonimizadas.</p>
+    <h2>Finalidade e base legal</h2>
+    <p>Responder ao contato, avaliar a possibilidade de atendimento e prestar o serviço contratado (art. 7º, I e V, da LGPD). Os dados não são vendidos nem compartilhados com terceiros fora do necessário à prestação do serviço.</p>
+    <h2>Seus direitos</h2>
+    <p>Você pode pedir acesso, correção ou exclusão dos dados pelo e-mail <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+  </div></section>
+</Base>

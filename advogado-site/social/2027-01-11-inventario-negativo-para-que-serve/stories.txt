@@ -1,0 +1,3 @@
+Story 1: "Inventário negativo: para que serve" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "O que é inventário negativo?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

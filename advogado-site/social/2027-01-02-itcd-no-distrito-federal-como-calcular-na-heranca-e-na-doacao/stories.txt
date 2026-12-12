@@ -1,0 +1,3 @@
+Story 1: "ITCD no Distrito Federal: como calcular na herança e na doação" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "O que é o ITCD no Distrito Federal?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

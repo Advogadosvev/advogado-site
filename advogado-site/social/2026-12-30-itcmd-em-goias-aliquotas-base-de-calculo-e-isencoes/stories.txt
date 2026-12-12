@@ -1,0 +1,3 @@
+Story 1: "ITCMD em Goiás: alíquotas, base de cálculo e isenções" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "O que é o ITCMD em Goiás?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

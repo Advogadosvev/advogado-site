@@ -1,0 +1,3 @@
+Story 1: "Inventário e divórcio com filho menor: cartório ou Justiça?" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Inventário com herdeiro menor pode ser feito em cartório?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".

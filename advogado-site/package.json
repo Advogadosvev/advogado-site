@@ -1,0 +1,29 @@
+{
+  "name": "advogado-site",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "gerar": "node scripts/gerar-artigo.mjs",
+    "gerar:dry": "node scripts/gerar-artigo.mjs --dry-run",
+    "validar": "node scripts/validar-artigo.mjs",
+    "social": "node scripts/gerar-social.mjs",
+    "leis": "node scripts/baixar-leis.mjs",
+    "test": "node scripts/testar-travas.mjs",
+    "resumo": "node scripts/resumo-semanal.mjs",
+    "lancamento": "node scripts/gerar-lamina.mjs conteudo/lancamento.json",
+    "stories": "node scripts/gerar-lamina.mjs conteudo/stories.json",
+    "reagendar": "node scripts/reagendar.mjs",
+    "build:tudo": "PREVIEW_AGENDADOS=1 astro build"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.0.0",
+    "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

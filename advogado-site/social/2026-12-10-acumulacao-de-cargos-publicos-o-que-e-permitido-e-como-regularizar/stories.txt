@@ -1,0 +1,3 @@
+Story 1: "Acumulação de cargos públicos: o que é permitido e como regularizar" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "Posso ter dois cargos de professor?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".
