@@ -1,0 +1,3 @@
+Story 1: "Divórcio extrajudicial: quando é possível e como funciona" + sticker de link para o artigo.
+Story 2: pergunta da FAQ: "É obrigatório ter advogado no divórcio em cartório?" com enquete Sim/Não.
+Story 3: resposta curta e CTA sóbrio: "Artigo completo no link".
